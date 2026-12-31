@@ -39,3 +39,7 @@ The app is created at `build/App Volume.app`. macOS may ask for the audio permis
 ## Uninstall
 
 Turn off **Open at login** if you use it, quit App Volume, then move it from Applications to the Trash.
+
+## License
+
+[MIT](LICENSE)
